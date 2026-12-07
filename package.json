@@ -1,0 +1,14 @@
+{
+  "name": "e00422b96a37d421",
+  "main": "e00422b96a37d421@489.js",
+  "version": "489.0.0",
+  "homepage": "https://observablehq.com/d/e00422b96a37d421",
+  "author": {
+    "name": "Cadena310",
+    "url": "https://github.com/Cadena310"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
