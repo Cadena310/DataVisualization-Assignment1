@@ -5,6 +5,8 @@
 
 ![Rendered notebook: info card, SVG camera phone and movie scatterplot](images/notebook.png)
 
+*Full notebook - Part 1 info card (top), Part 2 camera phone (middle), Part 3 scatterplot (bottom)*
+
 **Installation**
 ---
 1. `git clone https://github.com/Cadena310/DataVisualization-Assignment1.git`
